@@ -1,0 +1,13 @@
+{
+  "exit_code": 0,
+  "mem_limit": "2G",
+  "script": "verify_erdos7.py",
+  "script_sha256": "1f9e3fb912eaff30881a75baf669953d3c4a1f95399a0cfedf03265a36b25f24",
+  "status": "pass",
+  "stdout_bytes": 383,
+  "stdout_sha256": "44f6775a80858fc8f4d852cf86a1c4a6759df74e84cec508c3d31466531fc9bb",
+  "stdout_tail": "9-coset corner bounds: a=2 min=19 (exact 19), a=3 min=52 (exact 52)\nDirect Z/M*Z witness verification: 19 cases all match U(a,b,c,q,r)\n  Spotlights: u(4725)=791, u(7875)=1514, u(11025)=2015, u(14175)=2204, u(23625)=3791, u(42525)=6443\nUniform density check (875 cases): min u(M)/M = 0.122685185186 at (25, 25, 25, 5, 7) > 53/432 = 0.122685185185 (margin=5.655e-13)\nALL_CHECKS_PASSED\n",
+  "stdout_truncated": false,
+  "timeout_seconds": 10.0,
+  "wall_seconds": 0.266
+}

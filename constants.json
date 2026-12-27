@@ -1,0 +1,28 @@
+{
+  "constants": {
+    "C_1": 1,
+    "C_2": 7,
+    "C_3": 25,
+    "C_4": 76,
+    "C_5": 229,
+    "corner_bound_a2": 19,
+    "corner_bound_a3": 52,
+    "density_den": 432,
+    "density_grid_cases": 875,
+    "density_num": 53,
+    "direct_witness_cases": 19,
+    "u_11025": 2015,
+    "u_14175": 2204,
+    "u_1575": 314,
+    "u_19845": 3444,
+    "u_2205": 480,
+    "u_23625": 3791,
+    "u_33075": 5012,
+    "u_42525": 6443,
+    "u_4725": 791,
+    "u_6615": 1227,
+    "u_7875": 1514
+  },
+  "script": "verify_erdos7.py",
+  "script_sha256": "1f9e3fb912eaff30881a75baf669953d3c4a1f95399a0cfedf03265a36b25f24"
+}

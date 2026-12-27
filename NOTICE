@@ -1,0 +1,11 @@
+Upstream formalization attribution (Apache License 2.0):
+
+- `Upstream/CoveringSystem.lean` vendors `CoveringSystem` and `StrictCoveringSystem`
+  from `google-deepmind/formal-conjectures`,
+  `FormalConjecturesForMathlib/NumberTheory/CoveringSystem.lean`
+  at commit `d4a01f25e87cae80c9ca2713a88b493a85915b21` (2026-12-22),
+  Copyright 2025 The Formal Conjectures Authors, licensed under Apache-2.0.
+- The odd-covering-system predicate `¬ C.moduli i ≤ Ideal.span {2} ∧ C.moduli i ≠ ⊤`
+  matches `FormalConjectures/ErdosProblems/7.lean`
+  at commit `7db2ea3b91bfbd0ab620215163e6c488bbb916d5` (2026-10-14),
+  Copyright 2025 The Formal Conjectures Authors, licensed under Apache-2.0.

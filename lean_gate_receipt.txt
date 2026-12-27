@@ -1,0 +1,49 @@
+# Lean Gate Receipt — Erdős Problem #7 (`Erdos7`)
+# Toolchain: leanprover/lean4:v4.34.1
+# Mathlib: v4.34.1 (pinned in lake-manifest.json)
+# Date: 2026-12-27 UTC
+
+=== LEAN_GATE.PY POSITIVE CONTROL ===
+PASS source scan (heuristic pre-filter; 6 files, local imports included)
+PASS lake build Erdos7.Main Erdos7.Witnesses
+PASS pinned packages (lake-manifest.json)
+PASS kernel replay (leanchecker) Erdos7.Basic Erdos7.LowerBound Erdos7.Main Erdos7.UpperBound Erdos7.Witnesses Upstream.CoveringSystem
+PASS axioms Erdos7.exact_uncovered_three_pow_mul: ['Classical.choice', 'Quot.sound', 'propext'] (out-of-band audit)
+PASS axioms Erdos7.isLeast_uncovered_three_pow_mul: ['Classical.choice', 'Quot.sound', 'propext'] (out-of-band audit)
+PASS axioms Erdos7.beltran_conjecture_5: ['Classical.choice', 'Quot.sound', 'propext'] (out-of-band audit)
+PASS axioms Erdos7.exact_uncovered_81_q2_r: ['Classical.choice', 'Quot.sound', 'propext'] (out-of-band audit)
+PASS axioms Erdos7.exact_uncovered_9_qb_r: ['Classical.choice', 'Quot.sound', 'propext'] (out-of-band audit)
+PASS axioms Erdos7.uniform_density_lower_bound: ['Classical.choice', 'Quot.sound', 'propext'] (out-of-band audit)
+PASS axioms Erdos7.no_strict_covering_dvd_three_pow_mul: ['Classical.choice', 'Quot.sound', 'propext'] (out-of-band audit)
+PASS axioms Erdos7.no_strict_covering_three_prime_support: ['Classical.choice', 'Quot.sound', 'propext'] (out-of-band audit)
+PASS axioms Erdos7.witness_u_4725: ['Classical.choice', 'Quot.sound', 'propext'] (out-of-band audit)
+PASS axioms Erdos7.witness_u_14175: ['Classical.choice', 'Quot.sound', 'propext'] (out-of-band audit)
+PASS axioms Erdos7.witness_u_7875: ['Classical.choice', 'Quot.sound', 'propext'] (out-of-band audit)
+PASS axioms Erdos7.witness_u_11025: ['Classical.choice', 'Quot.sound', 'propext'] (out-of-band audit)
+PASS axioms Erdos7.witness_u_23625: ['Classical.choice', 'Quot.sound', 'propext'] (out-of-band audit)
+INFO statement fidelity: not kernel-checked (no --bridge)
+RESULT: PASS
+CONTROL_EXIT=0
+
+=== PLANTED MUTATION 1: Falsify C_3 (25 -> 26) in Erdos7.beltran_conjecture_5 ===
+PASS source scan (heuristic pre-filter; 5 files, local imports included)
+FAIL lake build Erdos7.Main
+    ✖ [3097/3097] Building Erdos7.Main (1.8s)
+    error: Erdos7/Main.lean:64:44: unsolved goals
+    error: build failed
+FAIL axioms Erdos7.beltran_conjecture_5: None (out-of-band audit) (not checked: build failed or lake missing)
+INFO statement fidelity: not kernel-checked (no --bridge)
+RESULT: FAIL
+MUTATION_1_EXIT=1
+
+=== PLANTED MUTATION 2: Plant sorry in Erdos7.witness_u_4725 ===
+FAIL source scan (heuristic pre-filter; 6 files, local imports included)
+    banned: Erdos7/Witnesses.lean:14: sorry
+FAIL lake build Erdos7.Witnesses
+    ✖ [3098/3098] Building Erdos7.Witnesses (1.5s)
+    error: Erdos7/Witnesses.lean:15:2: unexpected token 'have'; expected command
+    error: build failed
+FAIL axioms Erdos7.witness_u_4725: None (out-of-band audit) (not checked: build failed or lake missing)
+INFO statement fidelity: not kernel-checked (no --bridge)
+RESULT: FAIL
+MUTATION_2_EXIT=1
